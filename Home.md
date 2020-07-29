@@ -11,3 +11,7 @@ https://github.com/mcrobs/smartswitch/wiki/Übersetzung
 ### Beispiel
 
 https://github.com/mcrobs/smartswitch/blob/master/docs/Weichenantrieb.pdf
+
+### Position und Endlage
+
+https://youtu.be/wNOVpHjI-pk
